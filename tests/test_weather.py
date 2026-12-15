@@ -19,8 +19,8 @@ def test_parse_time_regular_time():
 
 
 def test_parse_measurement_regular_line():
-    with pytest.raises(IndexError):
-        parse_measurement("21.7;14:32;14:21;Köln")
+    with pytest.raises(ValueError):
+        parse_measurement("Köln;14:21;21.7")
 
 def test_filter_by_temperature_regular_values():
     measurements = [

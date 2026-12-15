@@ -19,7 +19,7 @@ def test_parse_time_regular_time():
 
 
 def test_parse_measurement_regular_line():
-    with pytest.raises(TypeError):
+    with pytest.raises(ValueError):
         parse_measurement("Köln ; str(21:7) ;  43:7 ")
 
 def test_filter_by_temperature_regular_values():
